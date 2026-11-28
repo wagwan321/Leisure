@@ -1200,3 +1200,12 @@ body[data-page="leisure-club"] #hours { padding-block-end: clamp(2.5rem, 2rem + 
 
 /* Footer credit stays in one piece */
 .footer__by { white-space: nowrap; }
+
+/* Laptops (MacBook and similar): wide but short screens.
+   Sizes used to follow screen width only, so a 16" MacBook (about 1728 x 980 in the browser)
+   got the full big-monitor scale on a short screen. Here the whole scale follows screen height
+   too: about 86% at MacBook height, 100% from about 1100px tall. Small text keeps its size. */
+@media (min-width: 1100px) and (hover: hover) and (pointer: fine) {
+  html { font-size: clamp(84.375%, 1.4vh, 100%); }
+  :root { --t-xs: 15px; --t-sm: 16px; --t-base: 17px; }
+}
