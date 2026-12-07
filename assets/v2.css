@@ -959,20 +959,20 @@ html[dir="rtl"] .occ__body { padding: 1.5rem 22% 1.75rem 12%; }
 /* ---------- The Leisure Club · Indoors: black and white, the twin of Leisure Island ---------- */
 /* slate (owner, Nov 2026): calm blue-grey against the island olive, with beige accents */
 .club {
-  background: #3B4450; color: #F6F5F2;
+  background: #191919; color: #F6F5F2;
   --ink: #F6F5F2; --muted-ink: #B5B5B5; --line: rgba(255,255,255,.16); --line-strong: rgba(255,255,255,.4);
-  --bg: #3B4450; --card: #4A5562; --surface: #4A5562;
+  --bg: #191919; --card: #262626; --surface: #262626;
 }
 .club .eyebrow { color: #F6F5F2; }
 .club .eyebrow::before { background: var(--island-sun); opacity: 1; }
 .club .marquee__track span::after { color: var(--island-sun); }
 .page-hero.club .pill { border-color: rgba(255,255,255,.45); }
-.page-hero.club .pill--live { background: #F6F5F2; color: #3B4450; border-color: #F6F5F2; }
+.page-hero.club .pill--live { background: #F6F5F2; color: #191919; border-color: #F6F5F2; }
 .club--line { border-block-start: 1px solid var(--line); }
 .club .btn--light { --b-bg: transparent; --b-ink: #F6F5F2; --b-line: rgba(255,255,255,.5); }
 
 /* facility tiles: film where we have it, a dark card with the name where the photo is still to come */
-.ft { display: block; background: #3B4450; isolation: isolate; color: #F6F5F2; }
+.ft { display: block; background: #191919; isolation: isolate; color: #F6F5F2; }
 .ft::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(to top, rgba(0,0,0,.75), rgba(0,0,0,0) 55%); }
 .ft--blank { border: 0; }
 .ft--blank::after { background: none; }
@@ -1011,7 +1011,7 @@ html[data-motion="still"] .ftiles .ft::before { display: none; }
 .rows > .pt-wl > span { font-weight: 600; }
 .rows > .pt-wl a { color: inherit; }
 /* The Leisure Club: the free classes, big, on black */
-.clsum--club { background: #4A5562; border-color: rgba(255,255,255,.14); color: #F6F5F2; }
+.clsum--club { background: #262626; border-color: rgba(255,255,255,.14); color: #F6F5F2; }
 .clsum--club .clsum__split span { background: rgba(255,255,255,.1); }
 .clsum--club .clsum__tags span { border-color: rgba(255,255,255,.3); }
 .clsum--club .clsum__group--kids .clsum__tags span { border-color: rgba(230,32,40,.6); }
@@ -1060,24 +1060,24 @@ html[data-motion="still"] .ftiles .ft::before { display: none; }
 .ft__no { color: #E9DFC3; }
 .ft--blank .ft__no { -webkit-text-stroke-color: rgba(233,223,195,.5); }
 @media (max-width: 899px) { .ft--blank .ft__no { color: #E9DFC3; } }
-body[data-page="leisure-club"] .section--beige .eyebrow::before { background: #3B4450; }
-.clsum--club .clsum__count b { color: #3B4450; }
-.clsum--club .clsum__who { background: #3B4450; color: #F6F5F2; }
+body[data-page="leisure-club"] .section--beige .eyebrow::before { background: #191919; }
+.clsum--club .clsum__count b { color: #191919; }
+.clsum--club .clsum__who { background: #191919; color: #F6F5F2; }
 .clsum--club .clsum__group--kids .clsum__tags span { border-color: rgba(59,68,80,.45); }
-.clsum--club .clsum__group h3 small { color: #3B4450; }
+.clsum--club .clsum__group h3 small { color: #191919; }
 
 /* homepage: The Leisure Club as photos, like Summer lives here; free classes as one beige tile */
 .lctile { display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; text-decoration: none; }
 .lctile .eyebrow { color: #191919; }
-.lctile .eyebrow::before { background: #3B4450; }
+.lctile .eyebrow::before { background: #191919; }
 .lctile__n { display: grid; gap: .35rem; font-size: var(--t-lg); font-weight: 600; line-height: 1.2; color: #191919; }
-.lctile__n b { font-size: clamp(4rem, 2.5rem + 5vw, 7.5rem); font-weight: 700; letter-spacing: -.05em; line-height: .85; color: #3B4450; }
-.lctile__who { justify-self: start; align-self: flex-start; font-size: var(--t-sm); font-weight: 700; padding: .4rem .85rem; border-radius: 99px; background: #3B4450; color: #F6F5F2; }
-.lctile--list { background: #4A5562; color: #F6F5F2; }
+.lctile__n b { font-size: clamp(4rem, 2.5rem + 5vw, 7.5rem); font-weight: 700; letter-spacing: -.05em; line-height: .85; color: #191919; }
+.lctile__who { justify-self: start; align-self: flex-start; font-size: var(--t-sm); font-weight: 700; padding: .4rem .85rem; border-radius: 99px; background: #191919; color: #F6F5F2; }
+.lctile--list { background: #262626; color: #F6F5F2; }
 .lctile__list { display: flex; flex-wrap: wrap; gap: .3rem .9rem; font-size: var(--t-md); font-weight: 600; }
 .lctile--list .link-arrow { color: var(--island-sun); }
 .club .eyebrow::before { background: var(--island-sun) !important; }
-.lctile .eyebrow::before, body[data-page="leisure-club"] .section--beige .eyebrow::before { background: #3B4450 !important; }
+.lctile .eyebrow::before, body[data-page="leisure-club"] .section--beige .eyebrow::before { background: #191919 !important; }
 .lctile--list .link-arrow { align-self: flex-start; }
 
 /* Leisure Island and The Leisure Club: text sits in the open beside the photos, like Fitness and Aquatics */
@@ -1109,8 +1109,8 @@ body[data-page="leisure-club"] .section--beige .eyebrow::before { background: #3
 /* facilities: HYROX leads the list, in the open on cream */
 .lcmore { display: grid; gap: clamp(2rem, 1.5rem + 2vw, 3rem); margin-block-start: clamp(2rem, 1.5rem + 2vw, 3rem); }
 @media (min-width: 900px) { .lcmore { grid-template-columns: 5fr 7fr; align-items: start; gap: 4rem; } }
-.lchx { display: grid; gap: .6rem; justify-items: start; color: var(--ink); text-decoration: none; padding-block-start: 1.25rem; border-block-start: 3px solid #3B4450; }
-.lchx__name { font-size: clamp(3rem, 2rem + 4vw, 5.5rem); font-weight: 700; letter-spacing: -.04em; line-height: .9; color: #3B4450; }
+.lchx { display: grid; gap: .6rem; justify-items: start; color: var(--ink); text-decoration: none; padding-block-start: 1.25rem; border-block-start: 3px solid #191919; }
+.lchx__name { font-size: clamp(3rem, 2rem + 4vw, 5.5rem); font-weight: 700; letter-spacing: -.04em; line-height: .9; color: #191919; }
 .lchx__claim { font-size: var(--t-lg); font-weight: 600; }
 .lchx__p { font-size: var(--t-base); max-width: 38ch; }
 .lclist { display: grid; }
@@ -1132,7 +1132,7 @@ html[dir="rtl"] a.ft .ft__name::after { content: " ←" / ""; }
 /* focus on slate: beige, not red */
 .club :focus-visible { outline-color: var(--island-sun); }
 /* consistency: section dots slate on this page's cream sections, beige on slate */
-body[data-page="leisure-club"] .section:not(.club) .eyebrow::before { background: #3B4450 !important; }
+body[data-page="leisure-club"] .section:not(.club) .eyebrow::before { background: #191919 !important; }
 /* kids' classes stand apart */
 .lcfree .clsum__group--kids .clsum__tags span { background: rgba(233,223,195,.14); border-color: var(--island-sun); }
 .lcfree .link-arrow { color: var(--island-sun); }
@@ -1140,7 +1140,7 @@ body[data-page="leisure-club"] .section:not(.club) .eyebrow::before { background
 body[data-page="leisure-club"] #hours { padding-block-end: clamp(2.5rem, 2rem + 2vw, 4rem); }
 
 /* ---------- Homepage: The Leisure Club and Leisure Island on cream, their colour as an accent only (Nov 2026) ---------- */
-.hz { --hz: #3B4450; --hz-ink: #F6F5F2; }
+.hz { --hz: #191919; --hz-ink: #F6F5F2; }
 .hz--island { --hz: var(--island-lagoon); --hz-ink: #fff; }
 .hz > .wrap { border-block-start: 3px solid var(--hz); padding-block-start: clamp(1.75rem, 1.25rem + 1.5vw, 2.5rem); }
 .hz .eyebrow::before { background: var(--hz) !important; }
@@ -1149,7 +1149,7 @@ body[data-page="leisure-club"] #hours { padding-block-end: clamp(2.5rem, 2rem + 
 .hz .pill--live:not(.is-open) { background: transparent; color: var(--ink); border-color: currentColor; }
 .hz .it__label { background: var(--hz); color: var(--hz-ink); }
 /* the free-classes tile carries the club's slate; the facility list sits in the open */
-.hz--club .lctile:not(.lctile--list) { background: #3B4450; color: #F6F5F2; }
+.hz--club .lctile:not(.lctile--list) { background: #191919; color: #F6F5F2; }
 .hz--club .lctile:not(.lctile--list) .eyebrow { color: #F6F5F2; }
 .hz--club .lctile:not(.lctile--list) .eyebrow::before { background: var(--island-sun) !important; }
 .hz--club .lctile__n { color: #F6F5F2; }
@@ -1158,16 +1158,16 @@ body[data-page="leisure-club"] #hours { padding-block-end: clamp(2.5rem, 2rem + 
 .hz--club .lctile--list { background: transparent; color: var(--ink); padding-inline: 0; border-block-start: 1px solid var(--line-strong); border-radius: 0; }
 .hz--club .lctile--list .link-arrow { color: var(--hz); }
 /* homepage club and island: a little more of their colour (Nov 2026): a pale tint of each, a stronger rule, the heading word and labels in full colour */
-.hz--club { background: #E9EBEE; }
+.hz--club { background: #E8E6E1; }
 .hz--island { background: #ECEDE3; }
 .hz > .wrap { border-block-start-width: 6px; }
 .hz .h2 em { font-weight: 400; }
 .hz .eyebrow { color: var(--hz); }
 .hz .pill:not(.pill--fill):not(.pill--live) { border-color: var(--hz); color: var(--hz); }
-.hz--club .lctile--list { border-block-start-color: #3B4450; }
+.hz--club .lctile--list { border-block-start-color: #191919; }
 .hz > .wrap { border-block-start: 0; padding-block-start: 0; }
 .hz { border-block-start: 6px solid var(--hz); }
-.hz--club { background: #DFE3E8; }
+.hz--club { background: #E8E6E1; }
 .hz--island { background: #E4E6D7; }
 
 /* Events: kids' birthday packages, three side by side, text in the open */
@@ -1217,4 +1217,14 @@ body[data-page="leisure-club"] #hours { padding-block-end: clamp(2.5rem, 2rem + 
 .hapc__media--one { grid-template-columns: 1fr !important; }
 /* The Leisure Club page: cream, cream, then one slate block, and a deep slate footer to close it */
 body[data-page="leisure-club"] #free-classes + .lcend { border-block-start: 1px solid rgba(255,255,255,.16); }
-body[data-page="leisure-club"] .site-footer { background: #2B323B; }
+
+/* The Leisure Club · Indoors in black and white with beige accents, like Fitness (Dec 2026).
+   Free classes come first, short; the end band is short, like Leisure Island. */
+.lcfree2 { padding-block: clamp(3rem, 2rem + 3vw, 5rem); border-block-end: 1px solid var(--line); }
+.lcfree2__in { display: grid; gap: 1.5rem; align-items: end; }
+@media (min-width: 900px) { .lcfree2__in { grid-template-columns: 1fr auto; gap: 4rem; } }
+.lcfree2__side { display: grid; gap: 1rem; justify-items: start; }
+.lcfree2 .lcfree__n b { color: #191919; }
+.lcfree2 .pill--fill { background: #191919; color: #F6F5F2; border-color: #191919; }
+.lcfree2__links { display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; }
+.club .h4 b { color: var(--island-sun); }

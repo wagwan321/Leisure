@@ -619,8 +619,8 @@ TLC_add({
 
 /* Oct 2026: free classes summary. DRAFT for native review. */
 TLC_add({
-  ar: { "cs.free": "حصة أسبوعية مجانية", "cs.adults": "للكبار", "cs.kids": "للأطفال دون 16 سنة", "cs.see": "اطّلع على جدول هذا الأسبوع" },
-  fr: { "cs.free": "cours hebdomadaires gratuits", "cs.adults": "pour adultes", "cs.kids": "pour enfants de moins de 16 ans", "cs.see": "Voir le planning de la semaine" }
+  ar: { "cs.free": "حصة أسبوعية مجانية", "cs.adults": "للكبار", "cs.kids": "للأطفال دون 16 سنة", "cs.see": "اطّلع على جدول هذا الأسبوع", "lc.clsall": "كل الحصص، للكبار والصغار" },
+  fr: { "cs.free": "cours hebdomadaires gratuits", "cs.adults": "pour adultes", "cs.kids": "pour enfants de moins de 16 ans", "cs.see": "Voir le planning de la semaine", "lc.clsall": "Tous les cours, adultes et enfants" }
 });
 
 /* Oct 2026: Escape bungalows, The Pilates Club, kids' Learn to Swim. DRAFT for native review. */
