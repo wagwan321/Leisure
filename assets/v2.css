@@ -1209,3 +1209,6 @@ body[data-page="leisure-club"] #hours { padding-block-end: clamp(2.5rem, 2rem + 
   html { font-size: clamp(84.375%, 1.4vh, 100%); }
   :root { --t-xs: 15px; --t-sm: 16px; --t-base: 17px; }
 }
+
+/* Flipped side-by-side sections (photos left): the photos get the wide column, like the normal ones */
+@media (min-width: 960px) { .show--rev { grid-template-columns: 7fr 5fr; } }
