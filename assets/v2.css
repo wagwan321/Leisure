@@ -1212,3 +1212,9 @@ body[data-page="leisure-club"] #hours { padding-block-end: clamp(2.5rem, 2rem + 
 
 /* Flipped side-by-side sections (photos left): the photos get the wide column, like the normal ones */
 @media (min-width: 960px) { .show--rev { grid-template-columns: 7fr 5fr; } }
+
+/* Homepage HYROX: one wide photo (its video moved to the Leisure Club facilities) */
+.hapc__media--one { grid-template-columns: 1fr !important; }
+/* The Leisure Club page: cream, cream, then one slate block, and a deep slate footer to close it */
+body[data-page="leisure-club"] #free-classes + .lcend { border-block-start: 1px solid rgba(255,255,255,.16); }
+body[data-page="leisure-club"] .site-footer { background: #2B323B; }

@@ -66,26 +66,40 @@ scripts: assets/data/schedule.js, assets/memberships.js
             <ph r="free" tag="Video" t="Table tennis" video="loop-table-tennis" pos="50% 45%" alt="Members playing table tennis"/>
             <span class="ft__body"><span class="ft__name" data-i18n="lc.f7">Table tennis</span><span class="ft__info"><bdi>07:30 – 22:00</bdi></span></span>
           </div>
-          <div class="ft c6 r2 m2" data-reveal>
-            <ph r="free" t="The boxing room" img="boxing-pads" pos="50% 45%" alt="A coach holding pads for a member in the boxing room" sz="(min-width: 900px) 50vw, 100vw"/>
+          <a class="ft c8 r3 m2" href="fitness.html#hyrox" data-reveal>
+            <ph r="free" tag="Video" t="The HYROX gym" video="loop-hyrox-floor" pos="50% 50%" alt="The HYROX gym: turf lane, rowers, sleds and the pink light ceiling" x='aria-hidden="true"'/>
+            <span class="ft__body"><span class="ft__name">HYROX</span><span class="ft__info" data-i18n="hapc.badge">Lebanon's first HYROX gym</span></span>
+          </a>
+          <div class="ft c4 r3 m2" data-reveal style="--i:1">
+            <ph r="free" t="The boxing room" img="boxing-pads" pos="50% 45%" alt="A coach holding pads for a member in the boxing room" sz="(min-width: 900px) 33vw, 100vw"/>
             <span class="ft__body"><span class="ft__name" data-i18n="lc.f6">Boxing room</span><span class="ft__info" data-i18n="lc.f6i">Boxing &amp; kickboxing classes</span></span>
           </div>
-          <div class="ft c3 r2" data-reveal style="--i:1">
-            <ph r="free" t="The jacuzzi" img="jacuzzi-lounge" pos="35% 40%" alt="The lounge looking onto the jacuzzi and the indoor pool" sz="(min-width: 900px) 25vw, 50vw"/>
+          <div class="ft c6 r2" data-reveal>
+            <ph r="free" t="The jacuzzi" img="jacuzzi-lounge" pos="35% 40%" alt="The lounge looking onto the jacuzzi and the indoor pool" sz="(min-width: 900px) 50vw, 50vw"/>
             <span class="ft__body"><span class="ft__name" data-i18n="lc.f8">Jacuzzi</span><span class="ft__info" data-i18n="lc.f8i">Next to the indoor pool</span></span>
           </div>
-          <a class="ft c3 r2" href="#free-classes" data-reveal style="--i:2">
-            <ph r="free" t="The studios" img="studio-balls" pos="50% 40%" alt="A class with exercise balls in the studio" sz="(min-width: 900px) 25vw, 50vw" x='aria-hidden="true"'/>
+          <a class="ft c6 r2" href="#free-classes" data-reveal style="--i:1">
+            <ph r="free" t="The studios" img="studio-balls" pos="50% 40%" alt="A class with exercise balls in the studio" sz="(min-width: 900px) 50vw, 50vw" x='aria-hidden="true"'/>
             <span class="ft__body"><span class="ft__name" data-i18n="lc.f10">Studios</span><span class="ft__info" data-i18n="lc.f10j">Home of the free classes</span></span>
           </a>
         </div>
-        <div class="lcmore">
-          <a class="lchx" href="fitness.html#hyrox" data-reveal>
-            <span class="lchx__name">HYROX</span>
-            <span class="lchx__claim" data-i18n="hapc.badge">Lebanon's first HYROX gym</span>
-            <span class="lchx__p" data-i18n="hapc.free">Free access to Athlete Performance Center for every age, every fitness level.</span>
-            <span class="link-arrow" data-i18n="hapc.cta1">Discover the Center</span>
-          </a>
+      </div>
+    </section>
+
+    <!-- Hours -->
+    <section class="section club--line" id="hours" aria-labelledby="lc-hours-title">
+      <div class="wrap show">
+        <div class="show__text">
+          <span class="eyebrow" data-reveal data-i18n="lc.h.eyebrow">Opening hours</span>
+          <h2 class="h2" id="lc-hours-title" data-reveal data-i18n-html="lc.h.title">Six days <em>a week.</em></h2>
+        </div>
+        <div class="rows" data-reveal>
+          <div><span data-i18n="ms.in.h1">Mon to Fri</span><b><bdi>07:30 – 22:00</bdi></b></div>
+          <div><span data-i18n="ms.in.h2">Saturday</span><b><bdi>07:30 – 21:00</bdi></b></div>
+          <div><span data-i18n="ms.in.h3">Sunday</span><b data-i18n="ms.closed">Closed</b></div>
+          <div><span data-i18n="lc.h.pool">Indoor pool, members</span><b><bdi>08:30 – 21:30</bdi></b></div>
+          <div><span data-i18n="lc.h.sauna">Sauna · Mon, Wed, Fri</span><b><bdi>09:00 – 21:30</bdi></b></div>
+          <div><span data-i18n="lc.h.steam">Steam room · Tue, Thu, Sat</span><b><bdi>09:00 – 21:30</bdi></b></div>
         </div>
       </div>
     </section>
@@ -103,24 +117,6 @@ scripts: assets/data/schedule.js, assets/memberships.js
         <div class="clsum__groups lcfree__groups" data-reveal>
           <div class="clsum__group"><h3 data-i18n="ms.adults">Adults</h3><div class="clsum__tags" data-clsum-list="adults"></div></div>
           <div class="clsum__group clsum__group--kids"><h3><span data-i18n="ms.kids">Kids</span> <small data-i18n="ms.kids.age">Under 16</small></h3><div class="clsum__tags" data-clsum-list="kids"></div></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Hours -->
-    <section class="section" id="hours" aria-labelledby="lc-hours-title">
-      <div class="wrap show">
-        <div class="show__text">
-          <span class="eyebrow" data-reveal data-i18n="lc.h.eyebrow">Opening hours</span>
-          <h2 class="h2" id="lc-hours-title" data-reveal data-i18n-html="lc.h.title">Six days <em>a week.</em></h2>
-        </div>
-        <div class="rows" data-reveal>
-          <div><span data-i18n="ms.in.h1">Mon to Fri</span><b><bdi>07:30 – 22:00</bdi></b></div>
-          <div><span data-i18n="ms.in.h2">Saturday</span><b><bdi>07:30 – 21:00</bdi></b></div>
-          <div><span data-i18n="ms.in.h3">Sunday</span><b data-i18n="ms.closed">Closed</b></div>
-          <div><span data-i18n="lc.h.pool">Indoor pool, members</span><b><bdi>08:30 – 21:30</bdi></b></div>
-          <div><span data-i18n="lc.h.sauna">Sauna · Mon, Wed, Fri</span><b><bdi>09:00 – 21:30</bdi></b></div>
-          <div><span data-i18n="lc.h.steam">Steam room · Tue, Thu, Sat</span><b><bdi>09:00 – 21:30</bdi></b></div>
         </div>
       </div>
     </section>
